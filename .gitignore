@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Local/private config
+邮箱告警.txt
+*.env
+.env*
+!.env.example
+*.local
+config.local.*
+
+# Runtime detection history and generated outputs
+detection_history.db
+detection_history.json
+detection_data.json
+/exports/
+/runs/
+
+# Datasets and labels
+/datasets/
+
+# Model binaries
+*.pt
+*.pth
+*.onnx
+*.engine
+*.weights
+
+# Cache/logs
+*.cache
+*.log
+
+# IDE/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

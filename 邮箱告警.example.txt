@@ -1,0 +1,5 @@
+sender_email@example.com
+sender_authorization_code
+
+receiver_email@example.com
+receiver_authorization_code
